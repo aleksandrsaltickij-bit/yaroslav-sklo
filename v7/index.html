@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ярослав — ремонт автоскла, класика з фото</title>
+<meta name="claude:search" content="Варіант сайту майстра з ремонту автоскла в стилі міського автосервісу: перший екран на темно-синьому фото тріснутого скла, жовті кнопки, фото послуг у жовтих рамках, заголовки великими літерами, прайс, етапи, форма «Передзвонимо вам».">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident city auto service, the reference site's register
+   IDEA the reference shop: dark blue photo hero, yellow logo plate, photos in yellow offset frames
+   PICTURE close photo of cracked windshield under a deep blue wash, headline over its dark side
+   COLOUR navy #121a2b, white body, yellow #f6c21c on buttons, frames and marked words
+   TYPE Montserrat 300 for the big titles, 600/700 for labels and buttons
+   LAYOUT laptop: info bar, logo + menu, hero text left; centred caps section titles; phone: stacked, call bar */
+:root{color-scheme:light;--y:#f6c21c;--navy:#121a2b;--ink:#1c2130;--soft:#596172;--pale:#f3f4f7}
+*{box-sizing:border-box;min-width:0}
+::selection{background:var(--y);color:var(--navy)}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 Montserrat,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding:clamp(48px,6vw,96px) max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+h1,h2,h3{margin:0;line-height:1.12;text-wrap:balance}
+h1{font-weight:300;font-size:clamp(38px,5vw,60px);letter-spacing:-.01em}
+h2{font-weight:600;font-size:clamp(24px,2.8vw,34px);text-transform:uppercase;text-align:center;margin-bottom:40px;letter-spacing:.01em}
+h3{font-size:clamp(20px,2.2vw,28px);font-weight:600}
+p{margin:0}
+.y{color:var(--y)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 32px;background:var(--y);color:var(--navy);font:600 15px Montserrat,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:#ffd44d}
+.btn:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8db3ff;outline-offset:2px}
+.info{background:var(--navy);color:#c7cddb;font-size:13px;padding:10px max(5vw,16px);border-bottom:1px solid #26314a}
+.info .wrap{display:flex;flex-wrap:wrap;gap:6px 28px;align-items:center}
+.info .soc{margin-left:auto;display:flex;gap:8px}
+.info .soc a{border:1px solid #5d6884;padding:4px 14px;text-decoration:none;color:#fff}
+.hero{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,26,43,.95) 0%,rgba(18,26,43,.7) 38%,rgba(22,40,80,.12) 100%);z-index:1}
+.nav{position:relative;z-index:2;padding:18px max(5vw,16px)}
+.nav .wrap{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.logo{font-weight:800;font-style:italic;font-size:22px;text-decoration:none;color:var(--y);margin-right:auto;letter-spacing:-.02em}
+.logo b{background:var(--y);color:var(--navy);padding:0 8px;margin-left:4px}
+.nav nav{display:flex;font-size:14px}
+.nav nav a{text-decoration:none;padding:0 16px;border-left:1px solid #46516b}
+.nav nav a:first-child{border:0}
+.nav nav a:hover{color:var(--y)}
+.hin{position:relative;z-index:2;padding:clamp(56px,9vw,140px) max(5vw,16px) clamp(64px,10vw,150px)}
+.hin .txt{max-width:600px}
+.hin p{margin:24px 0 32px;color:#dde2ec;font-size:17px}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px}
+.tile{position:relative;text-decoration:none}
+.tile::after{content:"";position:absolute;right:-10px;bottom:-10px;width:55%;height:55%;background:var(--y);z-index:0}
+.tile figure{position:relative;z-index:1;margin:0;aspect-ratio:4/3.4;overflow:hidden;background:var(--navy)}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.tile:hover img{transform:scale(1.04)}
+.tile span{position:absolute;left:0;top:14px;background:rgba(18,26,43,.78);color:#fff;padding:5px 12px;font-size:14px}
+.tile b{position:absolute;left:0;bottom:0;right:0;padding:28px 14px 12px;color:#fff;font-size:17px;background:linear-gradient(0deg,rgba(18,26,43,.85),rgba(18,26,43,0))}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.framed{position:relative}
+.framed::before{content:"";position:absolute;left:-14px;top:-14px;width:55%;height:70%;background:var(--y)}
+.framed img{position:relative;width:100%;aspect-ratio:4/3;object-fit:cover}
+.split h3{margin-bottom:16px}
+.split p{color:var(--soft)}
+.split ul{padding-left:20px;margin:16px 0 0;color:var(--soft)}
+.split li{margin:6px 0}
+.prices{background:var(--pale)}
+table{width:100%;max-width:880px;margin:0 auto;border-collapse:collapse;background:#fff}
+td{padding:18px 24px;border-bottom:1px solid #e4e6ec}
+td:last-child{text-align:right;font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}
+td small{display:block;color:var(--soft);font-size:13px}
+.note{text-align:center;color:var(--soft);font-size:13px;margin-top:16px}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;text-align:center}
+.steps i{display:grid;place-items:center;width:64px;height:64px;margin:0 auto 16px;border:2px solid var(--y);border-radius:50%;font:700 20px Montserrat,sans-serif;font-style:normal}
+.steps h4{margin:0;font-size:17px}
+.steps p{color:var(--soft);font-size:15px;margin-top:6px}
+.cta{position:relative;background:var(--navy);color:#fff;overflow:hidden}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.18}
+.cta .split{position:relative;align-items:start}
+.cta h2{text-align:left;margin-bottom:16px}
+.cta p{color:#c7cddb}
+.cts{margin-top:26px;display:grid;gap:12px;font-size:17px}
+.cts small{display:block;color:#8e98ad;font-size:13px}
+form{display:grid;gap:12px}
+input,select{font:16px Montserrat,sans-serif;min-height:54px;padding:0 16px;border:0;background:#fff;color:var(--ink);width:100%}
+.ok{display:none;background:var(--y);color:var(--navy);padding:14px;font-size:15px}
+form.sent .ok{display:block}
+footer{background:#0c1220;color:#8e98ad;font-size:13px;padding:22px max(5vw,16px) 92px}
+.mbar{display:none}
+@media(max-width:980px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:780px){.nav nav{display:none}.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.tile b{font-size:15px;padding:20px 10px 8px}.tile span{font-size:13px}.steps{grid-template-columns:minmax(0,1fr)}.info .soc{display:none}.mbar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:9}.mbar .btn:first-child{background:#fff}}
+</style>
+</head>
+<body>
+<div class="info"><div class="wrap"><span>м. Одеса, вул. Прикладна, 12</span><span>+38 (067) 000-00-00</span><span>Пн–Сб 9:00–19:00</span><span class="soc"><a href="#">Instagram</a><a href="#">Telegram</a></span></div></div>
+<section class="hero">
+  <img src="../img/crack.jpg" alt="Тріщина на лобовому склі">
+  <div class="nav"><div class="wrap">
+    <a class="logo" href="#">ЯРОСЛАВ<b>СКЛО</b></a>
+    <nav><a href="#poslugy">Послуги</a><a href="#ciny">Ціни</a><a href="#etapy">Етапи</a><a href="#kontakty">Контакти</a></nav>
+  </div></div>
+  <div class="hin wrap"><div class="txt">
+    <h1>Ремонт автомобільного скла</h1>
+    <p>Майстер <span class="y">Ярослав</span> прибирає <span class="y">СКОЛИ</span> і зупиняє <span class="y">ТРІЩИНИ</span> на лобовому склі без його заміни. Один скол — 30–40 хвилин, оплата після роботи.</p>
+    <a class="btn" href="#kontakty">Передзвоніть мені</a>
+  </div></div>
+</section>
+
+<section class="band" id="poslugy"><div class="wrap">
+  <h2>Послуги</h2>
+  <div class="tiles" id="tiles"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap split">
+  <div class="framed"><img src="../img/box.jpg" alt="Автомобіль у сервісному боксі" loading="lazy"></div>
+  <div>
+    <h3>Ремонт скла в Одесі без заміни</h3>
+    <p>Лобове скло щодня тримає вітер, перепади температур і каміння з-під коліс. Невеликий скол за одну холодну ніч може піти тріщиною, і тоді скло доведеться міняти. Вчасний ремонт обходиться в рази дешевше.</p>
+    <ul><li>потертості від двірників — полірування;</li><li>скол у верхньому шарі — заливка полімером;</li><li>одинична тріщина до 30 см — зупинка й заповнення.</li></ul>
+  </div>
+</div></section>
+
+<section class="band prices" id="ciny"><div class="wrap">
+  <h2>Ціни</h2>
+  <table><tbody id="price"></tbody></table>
+  <p class="note">Ціни, телефон і адреса — приклад для чернетки. Точну вартість Ярослав назве по фото.</p>
+</div></section>
+
+<section class="band" id="etapy"><div class="wrap">
+  <h2>Як проходить ремонт</h2>
+  <div class="steps">
+    <div><i>1</i><h4>Огляд</h4><p>Оцінюю скол і обираю спосіб ремонту.</p></div>
+    <div><i>2</i><h4>Чистка</h4><p>Прибираю уламки, бруд і вологу.</p></div>
+    <div><i>3</i><h4>Полімер</h4><p>Заливаю склад і затверджую УФ-лампою.</p></div>
+    <div><i>4</i><h4>Полірування</h4><p>Знімаю надлишки, скол майже не видно.</p></div>
+  </div>
+</div></section>
+
+<section class="band cta" id="kontakty">
+  <img src="../img/garage.jpg" alt="" loading="lazy">
+  <div class="wrap split">
+    <div>
+      <h2>Передзвонимо вам</h2>
+      <p>Залиште номер, і Ярослав передзвонить протягом 15 хвилин у робочий час. Або надішліть фото сколу в Telegram.</p>
+      <div class="cts"><span>+38 (067) 000-00-00<small>дзвінок, Viber, Telegram</small></span><span>м. Одеса, вул. Прикладна, 12<small>Пн–Сб 9:00–19:00</small></span></div>
+    </div>
+    <form id="f" novalidate>
+      <input id="nm" placeholder="Ваше ім'я" autocomplete="given-name" aria-label="Ім'я">
+      <input id="ph" type="tel" placeholder="Телефон" autocomplete="tel" aria-label="Телефон">
+      <select id="wk" aria-label="Що зі склом"><option>Скол</option><option>Тріщина</option><option>Подряпини</option></select>
+      <button class="btn" type="submit">Передзвоніть мені</button>
+      <p class="ok" id="ok" role="status"></p>
+    </form>
+  </div>
+</section>
+<footer><div class="wrap">Ярослав · ремонт автоскла · чернетка сайту · фото: Unsplash</div></footer>
+<div class="mbar"><a class="btn" href="tel:+380670000000">Подзвонити</a><a class="btn" href="#kontakty">Записатися</a></div>
+<script>
+{
+  const T=[['Скол','від 450 ₴','wiper','Лобове скло автомобіля крупним планом'],['Тріщина','від 60 ₴/см','crack','Тріщина на склі'],['Полірування','від 900 ₴','tools','Інструменти для полірування'],['Антидощ','500 ₴','rain','Краплі дощу на лобовому склі']];
+  document.getElementById('tiles').innerHTML=T.map(t=>`<a class="tile" href="#ciny"><figure><img src="../img/${t[2]}.jpg" alt="${t[3]}" loading="lazy"><span>${t[0]}</span><b>${t[1]}</b></figure></a>`).join('');
+  const P=[['Ремонт сколу до 10 мм','перший скол на склі','450 ₴'],['Кожен наступний скол','у той самий візит','300 ₴'],['Скол понад 10 мм','або з тріщинками до 5 см','від 600 ₴'],['Ремонт тріщини до 30 см','за кожен сантиметр','від 60 ₴/см'],['Полірування лобового скла','подряпини від двірників','від 900 ₴'],['Антидощ','лобове скло','500 ₴']];
+  document.getElementById('price').innerHTML=P.map(p=>`<tr><td>${p[0]}<small>${p[1]}</small></td><td>${p[2]}</td></tr>`).join('');
+  const f=document.getElementById('f'),ph=document.getElementById('ph'),ok=document.getElementById('ok');
+  f.addEventListener('submit',e=>{e.preventDefault();if(ph.value.replace(/\D/g,'').length<10){ph.focus();ok.textContent='Вкажіть номер телефону повністю.';f.classList.add('sent');return}ok.textContent='Дякую! У чернетці заявка нікуди не йде. На готовому сайті вона прийде Ярославу в Telegram.';f.classList.add('sent')});
+}
+</script>
+</body>
+</html>

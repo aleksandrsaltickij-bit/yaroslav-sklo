@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ярослав — ремонт автоскла, мінімалізм</title>
+<meta name="claude:search" content="Мінімалістичний редакційний варіант сайту майстра з ремонту лобового скла: біле поле, великий заголовок, чорно-біле фото тріснутого скла, прайс поруч, порівняння ремонту і заміни скла, форма запису. Шрифт Inter Tight, один червоний акцент.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and exact: an expert who says little and shows numbers
+   IDEA a magazine spread about one repair: big headline, one black-and-white photograph, the facts in a column
+   PICTURE black-and-white close-up of cracked windshield across two thirds of the width, price column beside it
+   COLOUR pure white / black ink, grey #6b6b6b secondary, one red #d7301f for the price of a chip and the main action
+   TYPE Inter Tight 800 headline and figures, Inter 400 text
+   LAYOUT laptop: headline full width, photo 2/3 + price column 1/3 under it; phone: headline, photo, prices */
+:root{color-scheme:light;--ink:#0a0a0a;--soft:#6b6b6b;--hair:#e4e4e4;--red:#d7301f}
+*{box-sizing:border-box;min-width:0}
+::selection{background:#0a0a0a;color:#fff}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}
+img{max-width:100%;display:block}
+.band{padding:clamp(40px,5vw,88px) max(5vw,16px)}
+.wrap{max-width:1280px;margin-inline:auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;font-weight:800;letter-spacing:-.035em;line-height:1;margin:0;text-wrap:balance}
+h1{font-size:clamp(44px,7.4vw,104px);max-width:14ch}
+h2{font-size:clamp(30px,3.8vw,50px)}
+h3{font-size:19px;letter-spacing:-.015em;font-weight:700}
+p{margin:0}
+.top{display:flex;align-items:center;gap:28px;flex-wrap:wrap;padding:20px max(5vw,16px);border-bottom:1px solid var(--ink)}
+.top b{font-family:"Inter Tight",sans-serif;font-weight:800;font-size:18px;margin-right:auto;letter-spacing:-.02em}
+.top a{text-decoration:none;font-size:15px}
+.top a:hover{text-decoration:underline}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--ink);color:#fff;font:500 16px Inter,sans-serif;text-decoration:none;border:0;cursor:pointer;white-space:nowrap;transition:background .2s}
+.btn:hover{background:var(--red)}
+.btn.ln{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.btn.ln:hover{background:var(--ink);color:#fff}
+.btn:focus-visible,input:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.lede{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin-top:28px}
+.lede p{max-width:48ch;font-size:19px;color:var(--soft)}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.spread{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:clamp(24px,3vw,48px);margin-top:clamp(32px,5vw,64px)}
+.spread figure{margin:0}
+.spread figure img{width:100%;aspect-ratio:16/10;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.spread figcaption{font-size:13px;color:var(--soft);margin-top:10px}
+.col h2{font-size:clamp(26px,2.6vw,34px);padding-bottom:14px;border-bottom:2px solid var(--ink)}
+.pl div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 16px;padding:14px 0;border-bottom:1px solid var(--hair);align-items:baseline}
+.pl span{font-weight:500}
+.pl small{grid-column:1;color:var(--soft);font-size:13px}
+.pl b{grid-row:1/3;grid-column:2;align-self:center;font:800 26px "Inter Tight",sans-serif;letter-spacing:-.03em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.pl div:first-child b{color:var(--red)}
+.note{font-size:13px;color:var(--soft);margin-top:12px}
+.vs{border-top:2px solid var(--ink);padding-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,4vw,64px)}
+.vs p{color:var(--soft);margin-top:14px;max-width:40ch}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th{text-align:left;font:700 15px "Inter Tight",sans-serif;padding:0 0 12px;border-bottom:1px solid var(--ink)}
+td{padding:14px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+td:first-child{color:var(--soft);width:34%;padding-right:16px}
+td:nth-child(2){font-weight:500;padding-right:16px}
+.wide img{width:100%;height:clamp(260px,36vw,480px);object-fit:cover;object-position:50% 45%;filter:grayscale(1)}
+.ord{border-top:2px solid var(--ink);padding-top:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px)}
+.ord dl{margin:24px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 28px;font-size:17px}
+.ord dt{color:var(--soft)}.ord dd{margin:0}
+form{display:grid;gap:22px}
+label{display:grid;gap:2px;font-size:13px;color:var(--soft)}
+input{font:20px Inter,sans-serif;border:0;border-bottom:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:10px 0;width:100%;border-radius:0}
+.ok{display:none;font-size:15px}
+form.sent .ok{display:block}
+footer{padding:24px max(5vw,16px) 90px;color:var(--soft);font-size:13px;border-top:1px solid var(--hair)}
+.mbar{display:none}
+@media(max-width:900px){.spread,.vs,.ord{grid-template-columns:minmax(0,1fr)}.top a:not(.btn){display:none}}
+@media(max-width:560px){.top .btn{display:none}.acts{width:100%}.acts .btn{flex:1 1 100%}.mbar{display:grid;grid-template-columns:1fr 1fr;gap:8px;position:fixed;inset:auto 0 0;z-index:9;background:#fff;border-top:1px solid var(--ink);padding:8px}td:first-child{width:40%}}
+</style>
+</head>
+<body>
+<header class="top"><b>Ярослав. Автоскло</b><a href="#ciny">Ціни</a><a href="#remont">Ремонт чи заміна</a><a href="#zapys">Запис</a><a class="btn" href="#zapys">Записатися</a></header>
+
+<section class="band"><div class="wrap">
+  <h1>Скол на лобовому склі. Ремонт за 30 хвилин.</h1>
+  <div class="lede">
+    <p>Заповнюю скол полімером і затверджую ультрафіолетом. Скло не міняємо, скол перестає рости і майже не видно.</p>
+    <div class="acts"><a class="btn" href="#zapys">Надіслати фото сколу</a><a class="btn ln" href="tel:+380670000000">+38 (067) 000-00-00</a></div>
+  </div>
+  <div class="spread" id="ciny">
+    <figure><img src="../img/crack.jpg" alt="Тріщина на лобовому склі, чорно-біле фото"><figcaption>Тріщина пішла від сколу, який не відремонтували вчасно.</figcaption></figure>
+    <div class="col">
+      <h2>Ціни</h2>
+      <div class="pl" id="pl"></div>
+      <p class="note">Ціни, телефон і адреса — приклад для чернетки.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" id="remont" style="padding-top:0"><div class="wrap vs">
+  <div>
+    <h2>Ремонт чи заміна</h2>
+    <p>Скол до 10 мм і тріщину до 30 см майже завжди можна відремонтувати. Якщо ні, скажу одразу.</p>
+  </div>
+  <table>
+    <thead><tr><th></th><th>Ремонт</th><th>Заміна скла</th></tr></thead>
+    <tbody>
+      <tr><td>Вартість</td><td>450–1 500 ₴</td><td>у рази дорожче</td></tr>
+      <tr><td>Час</td><td>30–60 хвилин</td><td>від кількох годин, плюс очікування скла</td></tr>
+      <tr><td>Заводське скло</td><td>залишається</td><td>знімається, ставиться нове</td></tr>
+      <tr><td>Герметик і датчики</td><td>не чіпаємо</td><td>переклеювання, інколи калібрування камер</td></tr>
+    </tbody>
+  </table>
+</div></section>
+
+<section class="wide"><img src="../img/wiper.jpg" alt="Лобове скло і двірник, чорно-біле фото" loading="lazy"></section>
+
+<section class="band" id="zapys"><div class="wrap ord">
+  <div>
+    <h2>Запис</h2>
+    <dl><dt>Телефон</dt><dd>+38 (067) 000-00-00</dd><dt>Пишіть</dt><dd>Telegram, Viber</dd><dt>Адреса</dt><dd>Одеса, вул. Прикладна, 12</dd><dt>Графік</dt><dd>Пн–Сб, 9:00–19:00</dd></dl>
+  </div>
+  <form id="f" novalidate>
+    <label for="nm">Ім'я<input id="nm" autocomplete="given-name"></label>
+    <label for="ph">Телефон<input id="ph" type="tel" autocomplete="tel"></label>
+    <button class="btn" type="submit">Передзвоніть мені</button>
+    <p class="ok" id="ok" role="status"></p>
+  </form>
+</div></section>
+<footer>Ярослав · ремонт сколів і тріщин · чернетка сайту · фото: Unsplash</footer>
+<div class="mbar"><a class="btn ln" href="tel:+380670000000">Подзвонити</a><a class="btn" href="#zapys">Записатися</a></div>
+<script>
+{
+  const P=[['Скол до 10 мм','перший на склі','450 ₴'],['Наступний скол','у той самий візит','300 ₴'],['Скол понад 10 мм','з тріщинками до 5 см','600 ₴'],['Тріщина до 30 см','за сантиметр','60 ₴'],['Полірування','лобове скло','900 ₴'],['Антидощ','лобове скло','500 ₴']];
+  document.getElementById('pl').innerHTML=P.map(p=>`<div><span>${p[0]}</span><small>${p[1]}</small><b>${p[2]}</b></div>`).join('');
+  const f=document.getElementById('f'),ph=document.getElementById('ph'),ok=document.getElementById('ok');
+  f.addEventListener('submit',e=>{e.preventDefault();if(ph.value.replace(/\D/g,'').length<10){ph.focus();ph.style.borderColor='var(--red)';ok.textContent='Вкажіть номер телефону повністю.';f.classList.add('sent');return}ph.style.borderColor='';ok.textContent='Дякую! У чернетці заявка нікуди не йде. На готовому сайті вона прийде Ярославу в Telegram.';f.classList.add('sent')});
+}
+</script>
+</body>
+</html>
